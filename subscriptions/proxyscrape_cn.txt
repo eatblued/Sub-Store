@@ -1,7 +1,11 @@
 socks5://113.249.111.67:1080#proxyscrape_cn-001
-socks5://120.133.82.62:44012#proxyscrape_cn-002
-socks5://120.133.82.62:44033#proxyscrape_cn-003
-socks5://120.133.82.62:44069#proxyscrape_cn-004
-socks5://120.133.82.62:44073#proxyscrape_cn-005
-socks5://120.133.82.62:44192#proxyscrape_cn-006
-socks5://120.133.82.62:44197#proxyscrape_cn-007
+socks5://120.133.82.62:44145#proxyscrape_cn-002
+socks5://120.133.82.62:44183#proxyscrape_cn-003
+socks5://120.133.82.62:44207#proxyscrape_cn-004
+socks5://120.133.82.62:44228#proxyscrape_cn-005
+socks5://120.133.82.62:44231#proxyscrape_cn-006
+socks5://221.176.85.225:1080#proxyscrape_cn-007
+socks5://47.92.152.43:4145#proxyscrape_cn-008
+socks5://49.87.198.124:8989#proxyscrape_cn-009
+socks5://61.190.77.79:1080#proxyscrape_cn-010
+socks5://8.148.23.202:3333#proxyscrape_cn-011
