@@ -1,5 +1,2 @@
-socks5://114.55.168.172:1080#pedro3pv_cn-001
-socks5://47.103.30.64:1080#pedro3pv_cn-002
-socks5://39.106.170.168:1080#pedro3pv_cn-003
-socks5://221.176.85.238:1080#pedro3pv_cn-004
-socks5://221.176.85.226:1080#pedro3pv_cn-005
+socks5://120.133.82.62:44178#pedro3pv_cn-001
+socks5://180.125.38.182:8989#pedro3pv_cn-002
