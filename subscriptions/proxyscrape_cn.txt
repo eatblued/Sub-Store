@@ -1,6 +1,1 @@
-socks5://120.133.82.62:44033#proxyscrape_cn-001
-socks5://120.133.82.62:44126#proxyscrape_cn-002
-socks5://120.133.82.62:44138#proxyscrape_cn-003
-socks5://120.133.82.62:44168#proxyscrape_cn-004
-socks5://221.225.48.100:8989#proxyscrape_cn-005
-socks5://61.142.113.42:6666#proxyscrape_cn-006
+socks5://210.77.27.162:7890#proxyscrape_cn-001
